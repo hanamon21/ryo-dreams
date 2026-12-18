@@ -1,4 +1,4 @@
-const CACHE='rerise-v2-2-0';
+const CACHE='rerise-v2-2-1';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icons/icon-180.png','./icons/icon-192.png','./icons/icon-512.png'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)));self.skipWaiting()});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('rerise-v')&&key!==CACHE).map(key=>caches.delete(key)))));self.clients.claim()});
