@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "RE:RISE Manager | ゲスト・活動管理",
+  "name": "RE:RISE | ゲストシート・3回98％",
   "short_name": "RE:RISE",
-  "description": "ゲストシートと活動進捗をシンプルに管理",
+  "description": "ゲストシート作成と登録後の参加・面談進捗管理",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
