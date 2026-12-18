@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "RE:RISE | ゲストシート・3回98％",
+  "name": "RE:RISE | ゲストシート・組織マップ",
   "short_name": "RE:RISE",
-  "description": "ゲストシート作成と登録後の参加・面談進捗管理",
+  "description": "ゲストシート作成、3回98％の進捗管理、左右の組織マップ",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
